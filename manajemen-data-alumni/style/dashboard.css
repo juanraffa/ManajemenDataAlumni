@@ -1,0 +1,769 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: #333;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Admin Dashboard Theme */
+.admin-dashboard {
+    background: #f8f9fa;
+}
+
+.admin-dashboard .navbar {
+    background: #2c3e50;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.admin-dashboard .navbar-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #ecf0f1;
+}
+
+.admin-dashboard .navbar-title::after {
+    content: 'ADMIN';
+    background: #e74c3c;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.6rem;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.admin-dashboard .navbar-actions {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.admin-dashboard .add-btn {
+    background: #3498db;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.admin-dashboard .add-btn:hover {
+    background: #2980b9;
+}
+
+.admin-dashboard .logout-btn {
+    background: #e74c3c;
+    color: #fff;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.admin-dashboard .logout-btn:hover {
+    background: #c0392b;
+}
+
+.admin-dashboard .content {
+    background: #fff;
+    max-width: 1100px;
+    margin: 2rem auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.admin-dashboard .table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.admin-dashboard .table-header h2 {
+    color: #2c3e50;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.admin-dashboard .alumni-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-dashboard .alumni-table thead {
+    background: #34495e;
+    color: #fff;
+}
+
+.admin-dashboard .alumni-table th,
+.admin-dashboard .alumni-table td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.admin-dashboard .alumni-table th {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.admin-dashboard .alumni-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+.admin-dashboard .alumni-table tbody tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.admin-dashboard .edit-btn {
+    background: #3498db;
+    color: #fff;
+    padding: 0.4rem 0.7rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+.admin-dashboard .edit-btn:hover {
+    background: #2980b9;
+}
+
+.admin-dashboard .delete-btn {
+    background: #e74c3c;
+    color: #fff;
+    padding: 0.4rem 0.7rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+.admin-dashboard .delete-btn:hover {
+    background: #c0392b;
+}
+
+.admin-dashboard .empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #7f8c8d;
+}
+
+.admin-dashboard .empty-state p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.admin-dashboard .footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #7f8c8d;
+    font-size: 0.8rem;
+    border-top: 1px solid #ecf0f1;
+}
+
+/* User Dashboard Theme */
+.user-dashboard {
+    background: #f8f9fa;
+}
+
+.user-dashboard .navbar {
+    background: #27ae60;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.user-dashboard .navbar-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #ecf0f1;
+}
+
+.user-dashboard .navbar-title::after {
+    content: 'USER';
+    background: #f39c12;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.6rem;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.user-dashboard .navbar-actions {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.user-dashboard .add-btn {
+    background: #f39c12;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.user-dashboard .add-btn:hover {
+    background: #e67e22;
+}
+
+.user-dashboard .logout-btn {
+    background: #e74c3c;
+    color: #fff;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.user-dashboard .logout-btn:hover {
+    background: #c0392b;
+}
+
+.user-dashboard .content {
+    background: #fff;
+    max-width: 1100px;
+    margin: 2rem auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.user-dashboard .table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.user-dashboard .table-header h2 {
+    color: #27ae60;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.user-dashboard .alumni-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.user-dashboard .alumni-table thead {
+    background: #27ae60;
+    color: #fff;
+}
+
+.user-dashboard .alumni-table th,
+.user-dashboard .alumni-table td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.user-dashboard .alumni-table th {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.user-dashboard .alumni-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+.user-dashboard .alumni-table tbody tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.user-dashboard .empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #7f8c8d;
+}
+
+.user-dashboard .empty-state p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.user-dashboard .footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #7f8c8d;
+    font-size: 0.8rem;
+    border-top: 1px solid #ecf0f1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .navbar-title {
+        font-size: 1.2rem;
+    }
+
+    .navbar-actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .content {
+        margin: 1rem;
+        padding: 0;
+    }
+
+    .table-header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .alumni-table {
+        font-size: 0.9rem;
+    }
+
+    .alumni-table th,
+    .alumni-table td {
+        padding: 0.6rem;
+    }
+
+    .action-links {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+}
+
+.admin-dashboard .add-btn {
+    background: #00d4ff;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.admin-dashboard .add-btn:hover {
+    background: #0099cc;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+.admin-dashboard .logout-btn {
+    background: #ff4757;
+    box-shadow: 0 0 15px rgba(255, 71, 87, 0.3);
+}
+
+.admin-dashboard .logout-btn:hover {
+    background: #ff3742;
+    box-shadow: 0 0 20px rgba(255, 71, 87, 0.5);
+}
+
+.admin-dashboard .content {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.admin-dashboard .content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #00d4ff, #0099cc, #00d4ff);
+    animation: adminGlow 3s ease-in-out infinite;
+}
+
+@keyframes adminGlow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.admin-dashboard .table-header h2 {
+    color: #1a1a2e;
+}
+
+.admin-dashboard .alumni-table thead {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.admin-dashboard .edit-btn {
+    background: #00d4ff;
+}
+
+.admin-dashboard .edit-btn:hover {
+    background: #0099cc;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
+}
+
+.admin-dashboard .delete-btn {
+    background: #ff4757;
+}
+
+.admin-dashboard .delete-btn:hover {
+    background: #ff3742;
+    box-shadow: 0 4px 15px rgba(255, 71, 87, 0.4);
+}
+
+.user-dashboard {
+    background: linear-gradient(135deg, #2d5016, #4a7c59);
+    position: relative;
+    overflow: hidden;
+}
+
+.user-dashboard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(255, 214, 10, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 140, 66, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.user-dashboard .navbar {
+    background: linear-gradient(135deg, #1a4d2e, #2d6a4f);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.user-dashboard .navbar-title::after {
+    content: 'USER';
+    background: linear-gradient(45deg, #ffd60a, #e6c200);
+    color: #1a4d2e;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-left: 10px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(255, 214, 10, 0.3);
+}
+
+.user-dashboard .add-btn {
+    background: #ffd60a;
+    color: #1a4d2e;
+    box-shadow: 0 0 15px rgba(255, 214, 10, 0.3);
+}
+
+.user-dashboard .add-btn:hover {
+    background: #e6c200;
+    box-shadow: 0 0 20px rgba(255, 214, 10, 0.5);
+}
+
+.user-dashboard .logout-btn {
+    background: #ff8c42;
+    box-shadow: 0 0 15px rgba(255, 140, 66, 0.3);
+}
+
+.user-dashboard .logout-btn:hover {
+    background: #e67e22;
+    box-shadow: 0 0 20px rgba(255, 140, 66, 0.5);
+}
+
+.user-dashboard .content {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.user-dashboard .content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ffd60a, #e6c200, #ffd60a);
+    animation: userGlow 3s ease-in-out infinite;
+}
+
+@keyframes userGlow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}
+
+.user-dashboard .table-header h2 {
+    color: #2d5016;
+}
+
+.user-dashboard .alumni-table thead {
+    background: linear-gradient(135deg, #2d5016, #4a7c59);
+}
+
+.user-dashboard .alumni-table tbody tr:hover {
+    background: linear-gradient(135deg, #f0f9f0, #e8f8e8);
+    box-shadow: 0 4px 20px rgba(45, 80, 22, 0.15);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+.user-dashboard .alumni-table tbody tr:nth-child(even) {
+    background: linear-gradient(135deg, #f9fdf9, #f5fdf5);
+}
+
+.navbar {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-title {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.add-btn {
+    background: #4CAF50;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.logout-btn {
+    background: #ff4b4b;
+    color: #fff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #e03e3e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 75, 75, 0.3);
+}
+
+.content {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: slideIn 0.5s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 1rem;
+}
+
+.table-header h2 {
+    color: #2a5298;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.alumni-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.alumni-table thead {
+    background: linear-gradient(135deg, #2a5298, #1e3c72);
+    color: #fff;
+}
+
+.alumni-table th,
+.alumni-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.alumni-table th {
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+.alumni-table tbody tr {
+    transition: 0.3s;
+}
+
+.alumni-table tbody tr:hover {
+    background: linear-gradient(135deg, #f0f4ff, #e8f2ff);
+    box-shadow: 0 4px 20px rgba(0, 212, 255, 0.15);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+.admin-dashboard .alumni-table tbody tr:nth-child(even) {
+    background: linear-gradient(135deg, #fafbff, #f5f7ff);
+}
+
+.action-links {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.edit-btn {
+    background: #2196F3;
+    color: #fff;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.edit-btn:hover {
+    background: #0b7dda;
+    box-shadow: 0 4px 10px rgba(33, 150, 243, 0.3);
+}
+
+.delete-btn {
+    background: #f44336;
+    color: #fff;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #da190b;
+    box-shadow: 0 4px 10px rgba(244, 67, 54, 0.3);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #999;
+}
+
+.empty-state p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #999;
+    font-size: 0.85rem;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 3rem;
+    letter-spacing: 0.3px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .navbar-title {
+        width: 100%;
+    }
+
+    .navbar-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .content {
+        padding: 1rem;
+        margin: 1rem;
+    }
+
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .alumni-table {
+        font-size: 0.9rem;
+    }
+
+    .alumni-table th,
+    .alumni-table td {
+        padding: 0.7rem;
+    }
+
+    .action-links {
+        flex-direction: column;
+    }
+}
